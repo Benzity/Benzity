@@ -24,12 +24,6 @@ Music AI Researcher · Alto Saxophonist · Frontend Developer
 
 🎵 *Layer-wise Representation Analysis of Self-Supervised Symbolic Music Models* — ISMIR 2026 준비중
 
-### Live Performances 🎷
-
-재즈 밴드 **블루트레인**, **Room 609**에서 알토 색소폰 연주 중
-
-> 2025.11 신림 작은따옴표 · 2026.01 양재천 수변문화심터 · 2026.01 건대 마미블루 · 2026.02 신림 작은따옴표 · 2026.03 한남 블루캣 · 2026.03 홍대 R6 레드로드 버스킹
-
 ### Tech Stack
 
 `React` `Next.js` `TypeScript` `Python` `Music AI`
