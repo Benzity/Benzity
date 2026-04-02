@@ -1,113 +1,39 @@
-<!-- PROFILE README FOR YOUNGHYUN (CALEB) CHOI -->
+# Hi, I'm Caleb Choi 👋
 
-<h1 align="center">✨ Welcome to My World ✨</h1>
-<p align="center">
-  <img src="https://img.shields.io/badge/Frontend-React-blue?style=flat-square&logo=react" />
-  <img src="https://img.shields.io/badge/Java-FE8F00?style=flat-square&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Music-Guitar-orange?style=flat-square&logo=spotify&logoColor=white" />
-</p>
+**Software Engineering Undergraduate @ Chung-Ang University, Seoul**
+
+Music AI Researcher · Alto Saxophonist · Frontend Developer
 
 ---
 
-## 👋 Hi, I’m **Caleb (Younghyun) Choi**
+### About
 
-> *"Frontend Engineer. Lifelong Learner. Music Enthusiast. Story Collector."*
+컴퓨터 과학과 음악의 교차점에서 연구하고 있습니다. 주요 관심 분야는 **Music AI**로, Computer Audition, Music Generation, Symbolic Music AI를 중심으로 공부하고 있습니다. 재즈 알토 색소포니스트로서 기술과 예술적 직관을 연결하는 Music AI 전문가를 목표로 하고 있습니다.
 
-- 🎓 **Undergraduate** in Software Engineering at **Chung-Ang University (Seoul, Korea)**  
-- 💻 **Frontend Developer** | React, Java, Python  
-- 🎸 **Band Leader & Guitarist** | Passion for Blues & Rock  
-- 🌍 **Traveler** | 12+ Countries explored, endless stories to tell  
-- ✨ **Dreamer** with a strong INTJ mindset: *"Plan smart, execute sharper."*
+### Positions
 
----
+| Period | Position |
+|--------|----------|
+| 2026.01 - Present | **Undergraduate Researcher**, Music and Audio Research Group (MARG), Seoul National University |
+| 2026.03 - Present | **CUAI 9th** Advanced Track, Chung-Ang University |
+| 2025.01 - 2025.12 | **Frontend Developer**, Likelion CAU 13th |
+| 2022.03 - Present | **B.S. in Computer Science & Engineering**, Chung-Ang University |
+| 2022.08 - 2024.02 | **KATUSA**, U.S. 8th Army, 2nd Infantry Division, 23rd CBRNE BN, 718th OD CO (EOD) |
 
-## 🧑‍💻 About Me
+### Research
 
-| Info                | Details                                                                 |
-|---------------------|-------------------------------------------------------------------------|
-| **Name**           | Choi Younghyun (Caleb)                                                   |
-| **Birthday**       | November 20, 2002 (24 years old)                                         |
-| **Blood Type**     | A                                                                        |
-| **MBTI**           | INTJ 🧠                                                                  |
-| **Military**       | Republic of Korea Army KATUSA 🇰🇷🇺🇸 (2022.08 ~ 2024.02)                  |
-| **Education**      | Chung-Ang Univ. (Software Engineering, 2022~)                            |
-| **Clubs & Orgs**   | - LikeLion CAU 13th (Frontend) 🦁 <br> - Nuriwoolim Band Club (Guitar Lead) 🎸 <br> - Korea Club (Exchange Student Society, VP) 🌐 <br> - Soul Band Club (President) 🎶 |
-| **Favorite Food**  | 🍝 Pasta, 🍣 Sushi, 🍱 Tonkatsu                                           |
-| **Favorite Artists** | John Mayer, Stevie Ray Vaughan, Oasis, 10cm, 적재 🎶                     |
-| **Countries Traveled** | 🇯🇵 🇨🇳 🇹🇭 🇶🇦 🇺🇸 🇨🇦 🇫🇷 🇨🇭 🇭🇺 🇭🇷 🇸🇮 🇩🇪 🇦🇹 🇨🇿 |
+🎵 *Layer-wise Representation Analysis of Self-Supervised Symbolic Music Models* — ISMIR 2026 준비중
 
----
+### Live Performances 🎷
 
-## 📸 Archive – *"Moments I treasure"*
+재즈 밴드 **블루트레인**, **Room 609**에서 알토 색소폰 연주 중
 
-<p align="center">
-  <img src="https://source.unsplash.com/random/250x250?travel" width="180" />
-  <img src="https://source.unsplash.com/random/250x250?music" width="180" />
-  <img src="https://source.unsplash.com/random/250x250?coding" width="180" />
-  <img src="https://source.unsplash.com/random/250x250?guitar" width="180" />
-</p>
+> 2025.11 신림 작은따옴표 · 2026.01 양재천 수변문화심터 · 2026.01 건대 마미블루 · 2026.02 신림 작은따옴표 · 2026.03 한남 블루캣 · 2026.03 홍대 R6 레드로드 버스킹
 
-> *A glimpse into my journey — from lines of code to chords on the stage, from Seoul streets to foreign cities.*  
+### Tech Stack
+
+`React` `Next.js` `TypeScript` `Python` `Music AI`
 
 ---
 
-## ❤️ What I Love
-
-- **Coding & Building**: Crafting ideas into real products  
-- **Music**: Guitar, blues improvisation, band performance  
-- **Exploring**: Culture, people, and places around the world  
-- **Learning**: Languages, new tech, and self-improvement  
-
----
-
-## ❓ FAQ – *Get to know me better*
-
-**Q: What excites you the most these days?**  
-A: Creating meaningful projects that connect people. And jamming with my band 🎶  
-
-**Q: What’s your life goal?**  
-A: To **build products and communities** that leave a lasting impact.  
-
-**Q: Isn’t it tough balancing 4 clubs, major studies, and music?**  
-A: Yes, but that’s what makes life fun — *growth comes from challenges*.  
-
-**Q: Do you have a favorite quote?**  
-A: *"Stay hungry, stay foolish." – Steve Jobs*  
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nujamso&show_icons=true&theme=radical" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nujamso&layout=compact&theme=radical" height="150"/>
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://velog.io/@nujamso">
-    <img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white" />
-  </a>
-  <a href="https://blog.naver.com/">
-    <img src="https://img.shields.io/badge/Naver%20Blog-03C75A?style=for-the-badge&logo=naver&logoColor=white" />
-  </a>
-  <a href="https://cau.ac.kr">
-    <img src="https://img.shields.io/badge/ChungAng%20Univ-005BAC?style=for-the-badge&logo=google-scholar&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>✨ "Code. Music. Stories. That’s my life in three words." ✨</i>
-</p>
-
----
-
-<p align="center">  
-  <sub>Copyright © 2025 Younghyun (Caleb) Choi. All Rights Reserved.</sub>  
-</p>
+[![Website](https://img.shields.io/badge/Website-000?style=flat-square&logo=vercel&logoColor=white)](https://your-website-url.com)
